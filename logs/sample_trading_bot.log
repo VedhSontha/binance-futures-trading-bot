@@ -1,0 +1,74 @@
+2026-05-01 20:30:07 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 20:30:33 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 20:30:33 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 20:30:33 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 20:30:34 | INFO     | trading_bot | ✅ Connected to Binance Futures Testnet
+2026-05-01 20:30:34 | DEBUG    | trading_bot | Fetching account balances...
+2026-05-01 20:30:34 | DEBUG    | trading_bot | API call [get_account_balance] attempt 1/3 params={}
+2026-05-01 20:30:34 | DEBUG    | trading_bot | API response [get_account_balance]: [{'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'FDUSD', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'BNB', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'ETH', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'BTC', 'balance': '0.01000000', 'crossWalletBalance': '0.01000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.01000000', 'maxWithdrawAmount': '0.01000000', 'marginAvailable': True, 'updateTime': 1777645165321}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'USDT', 'balance': '5000.00000000', 'crossWalletBalance': '5000.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '5000.00000000', 'maxWithdrawAmount': '5000.00000000', 'marginAvailable': True, 'updateTime': 1777645165284}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'USDC', 'balance': '5000.00000000', 'crossWalletBalance': '5000.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '5000.00000000', 'maxWithdrawAmount': '5000.00000000', 'marginAvailable': True, 'updateTime': 1777645165301}]
+2026-05-01 20:35:09 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 20:35:09 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 20:35:09 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 20:35:10 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 20:35:10 | DEBUG    | trading_bot | Fetching account balances...
+2026-05-01 20:35:10 | DEBUG    | trading_bot | API call [get_account_balance] attempt 1/3 params={}
+2026-05-01 20:35:10 | DEBUG    | trading_bot | API response [get_account_balance]: [{'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'FDUSD', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'BNB', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'ETH', 'balance': '0.00000000', 'crossWalletBalance': '0.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.00000000', 'maxWithdrawAmount': '0.00000000', 'marginAvailable': True, 'updateTime': 0}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'BTC', 'balance': '0.01000000', 'crossWalletBalance': '0.01000000', 'crossUnPnl': '0.00000000', 'availableBalance': '0.01000000', 'maxWithdrawAmount': '0.01000000', 'marginAvailable': True, 'updateTime': 1777645165321}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'USDT', 'balance': '5000.00000000', 'crossWalletBalance': '5000.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '5000.00000000', 'maxWithdrawAmount': '5000.00000000', 'marginAvailable': True, 'updateTime': 1777645165284}, {'accountAlias': 'oCAuSgmYXqXqmY', 'asset': 'USDC', 'balance': '5000.00000000', 'crossWalletBalance': '5000.00000000', 'crossUnPnl': '0.00000000', 'availableBalance': '5000.00000000', 'maxWithdrawAmount': '5000.00000000', 'marginAvailable': True, 'updateTime': 1777645165301}]
+2026-05-01 20:36:18 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 20:36:18 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 20:36:18 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 20:36:19 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 20:36:19 | INFO     | trading_bot | Placing MARKET order: BUY 0.001 BTCUSDT
+2026-05-01 20:36:19 | INFO     | trading_bot | [ORDER] Placing order: BUY 0.001 BTCUSDT @ MARKET
+2026-05-01 20:36:19 | DEBUG    | trading_bot | API call [place_order] attempt 1/3 params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-01 20:36:19 | DEBUG    | trading_bot | API response [place_order]: {'orderId': 13096819648, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa36ee2ac83f99825f41173', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777647980755}
+2026-05-01 20:36:19 | INFO     | trading_bot | MARKET order result: id=13096819648 status=NEW filled=0.0000
+2026-05-01 21:07:59 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 21:07:59 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 21:07:59 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 21:08:00 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 21:08:00 | DEBUG    | trading_bot | Fetching ticker price for BTCUSDT...
+2026-05-01 21:08:00 | DEBUG    | trading_bot | API call [get_ticker_price] attempt 1/3 params={'symbol': 'BTCUSDT'}
+2026-05-01 21:08:00 | DEBUG    | trading_bot | API response [get_ticker_price]: {'symbol': 'BTCUSDT', 'price': '78593.50', 'time': 1777649881006}
+2026-05-01 21:08:32 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 21:08:32 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 21:08:32 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 21:08:33 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 21:08:33 | INFO     | trading_bot | Placing LIMIT order: BUY 0.001 BTCUSDT @ $70000.0
+2026-05-01 21:08:33 | INFO     | trading_bot | [ORDER] Placing order: BUY 0.001 BTCUSDT @ LIMIT
+2026-05-01 21:08:33 | DEBUG    | trading_bot | API call [place_order] attempt 1/3 params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': '70000.0', 'timeInForce': 'GTC'}
+2026-05-01 21:08:33 | DEBUG    | trading_bot | API response [place_order]: {'orderId': 13096894163, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJdd43664e423156d930910e', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777649914611}
+2026-05-01 21:08:33 | INFO     | trading_bot | LIMIT order result: id=13096894163 status=NEW price=70000.00
+2026-05-01 21:08:53 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 21:08:53 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 21:08:53 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 21:08:54 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 21:08:54 | INFO     | trading_bot | Placing STOP_MARKET order: SELL 0.001 BTCUSDT trigger @ $75000.0
+2026-05-01 21:08:54 | INFO     | trading_bot | [ORDER] Placing order: SELL 0.001 BTCUSDT @ STOP_MARKET
+2026-05-01 21:08:54 | DEBUG    | trading_bot | API call [place_order] attempt 1/3 params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': '75000.0'}
+2026-05-01 21:08:54 | WARNING  | trading_bot | API error [place_order] attempt 1: code=-4164 msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-05-01 21:08:54 | INFO     | trading_bot | Retrying in 1.0s...
+2026-05-01 21:08:55 | DEBUG    | trading_bot | API call [place_order] attempt 2/3 params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': '75000.0'}
+2026-05-01 21:08:55 | WARNING  | trading_bot | API error [place_order] attempt 2: code=-4164 msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-05-01 21:08:55 | INFO     | trading_bot | Retrying in 2.0s...
+2026-05-01 21:08:57 | DEBUG    | trading_bot | API call [place_order] attempt 3/3 params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': '75000.0'}
+2026-05-01 21:08:57 | WARNING  | trading_bot | API error [place_order] attempt 3: code=-4164 msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-05-01 21:08:57 | INFO     | trading_bot | Retrying in 4.0s...
+2026-05-01 21:09:01 | ERROR    | trading_bot | Order failed: Failed after 3 attempts: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only). | details={'operation': 'place_order'}
+2026-05-01 21:09:14 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 21:09:14 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 21:09:14 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 21:09:15 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 21:09:15 | INFO     | trading_bot | Placing STOP_MARKET order: SELL 0.002 BTCUSDT trigger @ $75000.0
+2026-05-01 21:09:15 | INFO     | trading_bot | [ORDER] Placing order: SELL 0.002 BTCUSDT @ STOP_MARKET
+2026-05-01 21:09:15 | DEBUG    | trading_bot | API call [place_order] attempt 1/3 params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.002, 'stopPrice': '75000.0'}
+2026-05-01 21:09:15 | DEBUG    | trading_bot | API response [place_order]: {'algoId': 1000000063137330, 'clientAlgoId': 'x-Cb7ytekJcebedb9b66241c326b5739', 'algoType': 'CONDITIONAL', 'orderType': 'STOP_MARKET', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0020', 'algoStatus': 'NEW', 'triggerPrice': '75000.00', 'price': '0.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1777649956254, 'updateTime': 1777649956254, 'triggerTime': 0, 'goodTillDate': 0}
+2026-05-01 21:09:15 | INFO     | trading_bot | STOP_MARKET order result: id=0 status= stopPrice=0
+2026-05-01 21:10:45 | DEBUG    | trading_bot | Logging initialized — console=INFO, file=DEBUG
+2026-05-01 21:10:45 | INFO     | trading_bot | Connecting to Binance Futures Testnet...
+2026-05-01 21:10:45 | DEBUG    | trading_bot | Testnet URL: https://testnet.binancefuture.com
+2026-05-01 21:10:46 | INFO     | trading_bot | [OK] Connected to Binance Futures Testnet
+2026-05-01 21:10:46 | INFO     | trading_bot | Placing STOP_MARKET order: SELL 0.002 BTCUSDT trigger @ $75000.0
+2026-05-01 21:10:46 | INFO     | trading_bot | [ORDER] Placing order: SELL 0.002 BTCUSDT @ STOP_MARKET
+2026-05-01 21:10:46 | DEBUG    | trading_bot | API call [place_order] attempt 1/3 params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.002, 'stopPrice': '75000.0'}
+2026-05-01 21:10:46 | DEBUG    | trading_bot | API response [place_order]: {'algoId': 1000000063139312, 'clientAlgoId': 'x-Cb7ytekJ13ad6d7c454ccb54663783', 'algoType': 'CONDITIONAL', 'orderType': 'STOP_MARKET', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0020', 'algoStatus': 'NEW', 'triggerPrice': '75000.00', 'price': '0.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1777650047181, 'updateTime': 1777650047185, 'triggerTime': 0, 'goodTillDate': 0}
+2026-05-01 21:10:46 | INFO     | trading_bot | STOP_MARKET order result: id=1000000063139312 status=NEW stopPrice=75000.00
